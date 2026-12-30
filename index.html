@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hospital Management System</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Hospital Management System</h1>
+    <p>Patient registration demo connected to Java backend.</p>
+    <form id="patientForm">
+      <input id="name" placeholder="Patient name" required>
+      <input id="age" type="number" placeholder="Age" required>
+      <input id="phone" placeholder="Phone number" required>
+      <button type="submit">Register Patient</button>
+    </form>
+    <button id="loadBtn">View Patients</button>
+    <p id="message"></p><ul id="patientList"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
